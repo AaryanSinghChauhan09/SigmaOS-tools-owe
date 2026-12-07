@@ -56,6 +56,10 @@ impl WallpaperDescriptor {
         &self.output
     }
 
+    pub fn loop_video(&self) -> bool {
+        self.loop_video
+    }
+
     pub fn path(&self) -> &Path {
         &self.path
     }

@@ -29,10 +29,11 @@ fn main() -> ExitCode {
                 .unwrap_or("default");
             let d = WallpaperDescriptor::new(file, output);
             println!(
-                "{} -> kind={:?} playable={} output={}",
+                "{} -> kind={:?} playable={} loop={} output={}",
                 d.path().display(),
                 d.kind(),
                 d.is_playable(),
+                d.loop_video(),
                 d.output()
             );
             ExitCode::SUCCESS
