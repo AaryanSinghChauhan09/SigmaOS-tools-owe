@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS Tools Owe - Hyprland live wallpaper engine.
 
 use std::path::{Path, PathBuf};

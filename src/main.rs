@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-owe — wallpaper descriptor & engine CLI.
 //!
 //! Commands:
