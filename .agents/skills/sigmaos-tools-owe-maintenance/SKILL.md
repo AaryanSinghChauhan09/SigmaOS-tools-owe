@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-owe-maintenance
-description: Maintain SigmaOS-tools-owe (system): tools owe component
+description: "Maintain SigmaOS-tools-owe (system): tools owe component"
 ---
 
 # SigmaOS-tools-owe Maintenance & Parity Skill
