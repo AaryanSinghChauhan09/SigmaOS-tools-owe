@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## CLI
+
+```
+usage: owe info <file> [--output NAME] | owe set <file> --output NAME [...]
+```
+
 ## Next milestone
 
 Hardware and runtime integration
