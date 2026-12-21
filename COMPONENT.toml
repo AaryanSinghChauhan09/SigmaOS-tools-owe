@@ -3,7 +3,7 @@ name = "SigmaOS-tools-owe"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools owe component"
+description = "SigmaOS Tools Owe - Hyprland live wallpaper engine"
 upstream = []
 
 [contract]
