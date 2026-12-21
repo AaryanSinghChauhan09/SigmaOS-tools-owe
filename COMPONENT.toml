@@ -7,7 +7,7 @@ description = "SigmaOS Tools Owe - Hyprland live wallpaper engine"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-owe"]
 depends_on = []
 
 [maturity]
