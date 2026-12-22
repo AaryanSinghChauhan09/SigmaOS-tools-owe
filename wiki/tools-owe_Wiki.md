@@ -4,7 +4,7 @@ tools owe component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-owe`
 - **Maturity:** Implemented
 - **Language:** rust
 
