@@ -1,6 +1,6 @@
 # SigmaOS-tools-owe
 
-- **Description:** tools owe component
+- **Description:** SigmaOS Tools Owe - Hyprland live wallpaper engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~215 non-empty LOC
 - **Tests:** `tests/` present
