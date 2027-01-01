@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Hyprland live wallpaper engine
- Hyprland live wallpaper engine
+ SigmaOS component: Hyprland live wallpaper engine
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
